@@ -437,7 +437,7 @@ class ezcWorkflowDefinitionStorageXml implements ezcWorkflowDefinitionStorage
             case 'ezcWorkflowConditionIsGreaterThan':
             case 'ezcWorkflowConditionIsLessThan':
             case 'ezcWorkflowConditionIsNotEqual': {
-                $xmlCondition->setAttribute( 'value', $condition->getValue() );
+                $xmlCondition->setAttribute( 'value', (string) $condition->getValue() );
             }
             break;
 
