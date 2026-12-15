@@ -1,3 +1,14 @@
+1.5.3 - Tuesday 15 December 2026
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+- Updated: Tested on PHP 8.6; the workflow tests PHP 7.4 to 8.6.
+- Fixed: No deprecation notices on PHP 8.5 and 8.6: the visitor uses
+  SplObjectStorage::offsetExists() and offsetSet() instead of contains() and
+  attach(), optional object parameters are declared nullable, and the XML
+  definition storage no longer passes null to DOMElement::setAttribute().
+- Added: README.md describes the PHP 8.6 compatibility.
+
+
 1.5.2 - Friday 6 November 2026
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
